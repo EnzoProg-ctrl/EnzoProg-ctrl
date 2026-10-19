@@ -33,9 +33,9 @@
 
 ### 📡 Right now
 
-- 🛠️ Co-developing **Nepo Mall FIRS**, an AI facility-reporting system (thesis)
+- 🛠️ Co-developed **Nepo Mall FIRS**, an AI facility-reporting system (thesis)
 - 📌 Maintaining **JobStash**, my job-tracking web app
-- 🌱 Building **Novi** (in development)
+- 🌱 Building **Novi** (Under Development)
 - 💼 Open to **software engineering & AI internships**
 
 **Off the keyboard:** 🏃 running · 🏋️ gym · 🏀 basketball
