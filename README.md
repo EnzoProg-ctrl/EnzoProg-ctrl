@@ -26,7 +26,6 @@
 | 🌏 **Based in** | Pampanga, Philippines 🇵🇭 |
 | 🎓 **Degree** | B.S. Computer Science (2027) |
 | 🏛️ **University** | Holy Angel University |
-| 🏆 **Honors** | Consistent Dean's Lister |
 | 🔭 **Focus** | Full-stack web + applied AI |
 
 </td>
