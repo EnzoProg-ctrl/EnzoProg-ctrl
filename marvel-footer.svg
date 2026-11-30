@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="112" viewBox="0 0 1200 112" role="img" aria-labelledby="title">
-<title id="title">Build. Test. Assemble.</title>
-<rect width="1200" height="112" rx="12" fill="#0D1117"/>
-<path d="M24 1H405L420 7H780L795 1H1176" fill="none" stroke="#E62429" stroke-width="2"/>
-<text x="600" y="58" text-anchor="middle" fill="#F4BF62" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="25" letter-spacing="5">BUILD. TEST. ASSEMBLE.</text>
-<text x="600" y="88" text-anchor="middle" fill="#91A1B5" font-family="monospace" font-size="12" letter-spacing="2">MARVEL FAN. DEVELOPER AT HEART.</text>
-</svg>
