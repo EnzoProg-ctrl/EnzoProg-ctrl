@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="280" viewBox="0 0 600 280" role="img" aria-labelledby="title">
+<title id="title">Open channel — contact Laurenzo Centeno</title>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19212B"/><stop offset=".5" stop-color="#101820"/><stop offset="1" stop-color="#0D131B"/></linearGradient>
+<linearGradient id="armor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#741823"/><stop offset=".5" stop-color="#4D121C"/><stop offset="1" stop-color="#27151D"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFE1A0"/><stop offset=".5" stop-color="#C18A33"/><stop offset="1" stop-color="#ECC36F"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#99BAD4" stroke-opacity=".04"/></pattern>
+<filter id="bloom" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+<style>.eye-light{opacity:.8;animation:light 3.6s ease-in-out infinite}@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.eye-light{animation:none}}</style>
+</defs>
+<path d="M22 1H570L599 30V258L578 279H30L1 250V22Z" fill="url(#surface)" stroke="#3F3B3B" stroke-width="2"/>
+<path d="M22 1H570L599 30V258L578 279H30L1 250V22Z" fill="url(#grid)"/>
+<path d="M22 1H360L372 10H22Z" fill="#E6B85C"/>
+<path d="M460 279H578L599 258" fill="none" stroke="#E6B85C" stroke-width="2"/>
+<path d="M1 53V22L22 1" fill="none" stroke="#E6B85C" stroke-width="3"/>
+<text x="30" y="42" font-family="monospace" font-size="13" font-weight="400" fill="#93A9BC" letter-spacing="2" text-anchor="start">06 / OPEN CHANNEL</text>
+<text x="30" y="100" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" fill="#E6B85C" letter-spacing="0" text-anchor="start">LET’S BUILD</text><text x="30" y="150" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" fill="#E6B85C" letter-spacing="0" text-anchor="start">SOMETHING.</text><text x="30" y="203" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#EEF3FA" letter-spacing="0" text-anchor="start">laurenzocenteno@gmail.com</text><text x="30" y="248" font-family="monospace" font-size="12" font-weight="400" fill="#84E9F7" letter-spacing="0" text-anchor="start">PROJECTS / INTERNSHIPS / MARVEL THEORIES</text></svg>

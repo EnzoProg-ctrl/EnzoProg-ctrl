@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="850" viewBox="0 0 600 850" role="img" aria-labelledby="title">
+<title id="title">Personnel file — Laurenzo S. Centeno</title>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19212B"/><stop offset=".5" stop-color="#101820"/><stop offset="1" stop-color="#0D131B"/></linearGradient>
+<linearGradient id="armor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#741823"/><stop offset=".5" stop-color="#4D121C"/><stop offset="1" stop-color="#27151D"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFE1A0"/><stop offset=".5" stop-color="#C18A33"/><stop offset="1" stop-color="#ECC36F"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#99BAD4" stroke-opacity=".04"/></pattern>
+<filter id="bloom" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+<style>.eye-light{opacity:.8;animation:light 3.6s ease-in-out infinite}@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.eye-light{animation:none}}</style>
+</defs>
+<path d="M22 1H570L599 30V828L578 849H30L1 820V22Z" fill="url(#surface)" stroke="#3F3B3B" stroke-width="2"/>
+<path d="M22 1H570L599 30V828L578 849H30L1 820V22Z" fill="url(#grid)"/>
+<path d="M22 1H360L372 10H22Z" fill="#E32636"/>
+<path d="M460 849H578L599 828" fill="none" stroke="#E6B85C" stroke-width="2"/>
+<path d="M1 53V22L22 1" fill="none" stroke="#E32636" stroke-width="3"/>
+<text x="30" y="42" font-family="monospace" font-size="13" font-weight="400" fill="#93A9BC" letter-spacing="2" text-anchor="start">01 / PERSONNEL FILE</text>
+<text x="30" y="85" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="700" fill="#E6B85C" letter-spacing="0" text-anchor="start">BEHIND THE ARMOR</text><g transform="translate(300 260) scale(0.95)">
+<circle r="139" fill="none" stroke="#6C3340" stroke-width="1"/>
+<circle r="126" fill="none" stroke="#865148" stroke-width="1" stroke-dasharray="34 10 4 10"/>
+<g transform="scale(.60) translate(-300 -300)" stroke="#4F141B" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<defs>
+  <path id="helmet-faceplate" d="M257 141C229 140 207 155 194 177L207 306L195 325C198 346 212 366 230 388C247 411 257 434 262 447H338C344 419 361 397 376 380C394 357 405 339 408 324L394 306L405 177C391 156 368 141 343 141L330 250H270Z"/>
+  <clipPath id="helmet-face-clip"><use href="#helmet-faceplate"/></clipPath>
+</defs>
+<!-- Rounded crown and red side shell follow the supplied reference. -->
+<path d="M300 102C239 101 183 134 180 191L179 232Q179 238 175 244L176 300Q176 319 185 335L194 389Q194 411 210 430L254 489Q261 500 274 499H327Q337 500 345 489L388 432Q403 415 405 394L416 334Q424 322 425 303L424 245Q421 237 421 230L421 192C418 137 361 103 300 102Z" fill="#CE3540"/>
+<path d="M217 130V151M382 130V151" fill="none"/>
+<!-- Long gold mask, with the central red forehead inset. -->
+<use href="#helmet-faceplate" fill="#FFDA68" stroke="none"/>
+<rect x="185" y="135" width="118" height="360" fill="#D2A840" stroke="none" clip-path="url(#helmet-face-clip)"/>
+<use href="#helmet-faceplate" fill="none"/>
+<path d="M257 123L258 143L270 250H330L342 143V123M262 174Q300 164 338 174" fill="none"/>
+<!-- Side cuts narrow the mask into the characteristic jaw. -->
+<path d="M194 177L192 292L184 325M405 177L407 292L416 325" fill="none"/>
+<path d="M191 334Q208 361 227 383Q250 408 262 447L246 460L231 444Q232 426 215 405L201 383Z" fill="#CE3540" stroke-width="7"/>
+<path d="M409 334Q392 361 373 383Q350 408 338 447L354 460L369 444Q368 426 385 405L399 383Z" fill="#CE3540" stroke-width="7"/>
+<!-- Narrow cyan eye slit, retaining the live eye glow. -->
+<path d="M207 306C231 325 262 334 301 334C344 334 371 323 394 306L402 323C402 344 364 353 330 352L330 343Q300 346 270 343V352C238 353 207 344 201 329Z" fill="#56DDF6" stroke="#70E8FF" stroke-width="10" filter="url(#bloom)" class="eye-light"/>
+<path d="M207 306C231 325 262 334 301 334C344 334 371 323 394 306L402 323C402 344 364 353 330 352L330 343Q300 346 270 343V352C238 353 207 344 201 329Z" fill="#67DDF1" stroke-width="7"/>
+<!-- Angular chin and compact mouth opening, without a drawn nose. -->
+<path d="M253 447H347L360 462L341 488Q337 497 327 497H273Q263 497 258 489L243 462Z" fill="#CE3540" stroke-width="7"/>
+<path d="M261 461H339L334 485H317L311 478H288L282 485H267Z" fill="#FFDA68" stroke-width="7"/>
+</g>
+<path d="M-163-65H-142L-121-44M163 65H142L121 44" fill="none" stroke="#AB6D55"/>
+<circle cx="-163" cy="-65" r="3" fill="#E6B85C"/><circle cx="163" cy="65" r="3" fill="#84E9F7"/>
+</g><text x="300" y="434" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" fill="#EEF3FA" letter-spacing="0" text-anchor="middle">Laurenzo S. Centeno</text><text x="300" y="473" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#93A9BC" letter-spacing="0" text-anchor="middle">Full-stack builder. Applied AI enthusiast.</text><text x="300" y="508" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="400" fill="#84E9F7" letter-spacing="0" text-anchor="middle">Marvel fan.</text><text x="30" y="564" font-family="monospace" font-size="12" font-weight="400" fill="#E6B85C" letter-spacing="1" text-anchor="start">BASED IN</text><text x="30" y="594" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#EEF3FA" letter-spacing="0" text-anchor="start">Pampanga, Philippines</text><text x="30" y="630" font-family="monospace" font-size="12" font-weight="400" fill="#E6B85C" letter-spacing="1" text-anchor="start">EDUCATION</text><text x="30" y="660" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#EEF3FA" letter-spacing="0" text-anchor="start">B.S. Computer Science · 2027</text><text x="30" y="696" font-family="monospace" font-size="12" font-weight="400" fill="#E6B85C" letter-spacing="1" text-anchor="start">UNIVERSITY</text><text x="30" y="726" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="400" fill="#EEF3FA" letter-spacing="0" text-anchor="start">Holy Angel University</text><text x="30" y="770" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#84E9F7" letter-spacing="0" text-anchor="start">OPEN TO SOFTWARE ENGINEERING &amp; AI INTERNSHIPS</text><text x="30" y="816" font-family="monospace" font-size="14" font-weight="400" fill="#93A9BC" letter-spacing="0" text-anchor="start">OFF DUTY: RUNNING / GYM / BASKETBALL / MARVEL</text></svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-labelledby="title">
+<title id="title">Personal Portfolio — Interactive developer portfolio</title>
+<defs>
+<linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19212B"/><stop offset=".5" stop-color="#101820"/><stop offset="1" stop-color="#0D131B"/></linearGradient>
+<linearGradient id="armor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#741823"/><stop offset=".5" stop-color="#4D121C"/><stop offset="1" stop-color="#27151D"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFE1A0"/><stop offset=".5" stop-color="#C18A33"/><stop offset="1" stop-color="#ECC36F"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#99BAD4" stroke-opacity=".04"/></pattern>
+<filter id="bloom" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+<style>.eye-light{opacity:.8;animation:light 3.6s ease-in-out infinite}@keyframes light{0%,100%{opacity:.45}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.eye-light{animation:none}}</style>
+</defs>
+<path d="M22 1H1170L1199 30V274L1178 295H30L1 266V22Z" fill="url(#surface)" stroke="#3F3B3B" stroke-width="2"/>
+<path d="M22 1H1170L1199 30V274L1178 295H30L1 266V22Z" fill="url(#grid)"/>
+<path d="M22 1H360L372 10H22Z" fill="#E32636"/>
+<path d="M1060 295H1178L1199 274" fill="none" stroke="#E6B85C" stroke-width="2"/>
+<path d="M1 53V22L22 1" fill="none" stroke="#E32636" stroke-width="3"/>
+<text x="30" y="42" font-family="monospace" font-size="13" font-weight="400" fill="#93A9BC" letter-spacing="2" text-anchor="start">PROJECT 04 / LIVE</text>
+<path d="M1 62H228L253 87V295H30L1 266Z" fill="url(#armor)"/><text x="32" y="115" font-family="monospace" font-size="14" font-weight="400" fill="#E6B85C" letter-spacing="3" text-anchor="start">MK / 04</text><g transform="translate(126 188) scale(0.85)" fill="none" stroke="#E6B85C" stroke-width="3" stroke-linejoin="round"><rect x="-64" y="-47" width="128" height="85" rx="5"/><path d="M-64-26H64M-35-7L-49 7-35 21M35-7L49 7 35 21M9-12L-8 26M0 38V56M-30 56H30"/><path d="M-52-36H-49M-41-36H-38M-30-36H-27" stroke="#84E9F7"/></g><text x="126" y="267" font-family="monospace" font-size="12" font-weight="700" fill="#84E9F7" letter-spacing="0" text-anchor="middle">OPEN PROJECT ↗</text><text x="290" y="96" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#EEF3FA" letter-spacing="0" text-anchor="start">Personal Portfolio</text><text x="290" y="131" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#E6B85C" letter-spacing="0" text-anchor="start">Interactive developer portfolio</text><text x="290" y="174" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#93A9BC" letter-spacing="0" text-anchor="start">A WebGL dot-field background with custom GLSL shaders, a cursor-trail Nightwing</text><text x="290" y="203" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#93A9BC" letter-spacing="0" text-anchor="start">reveal, and a cinematic dark-mode transition.</text><text x="290" y="269" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#84E9F7" letter-spacing="0" text-anchor="start">React · Three.js · GLSL</text></svg>
