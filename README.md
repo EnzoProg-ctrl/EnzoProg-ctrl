@@ -12,8 +12,8 @@
 </a>
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE_MY_WORK-E62429?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://laurenzo-centeno.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-F4BF62?style=for-the-badge&logoColor=0D1117)](https://www.linkedin.com/in/enzo-centeno-6921b93b8/)
-[![Email](https://img.shields.io/badge/GET_IN_TOUCH-151B23?style=for-the-badge&logo=gmail&logoColor=85DFF5)](mailto:centenoenzo054@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-F4BF62?style=for-the-badge&logoColor=0D1117)](https://www.linkedin.com/in/laurenzo-centeno-6921b93b8/)
+[![Email](https://img.shields.io/badge/GET_IN_TOUCH-151B23?style=for-the-badge&logo=gmail&logoColor=85DFF5)](mailto:laurenzocenteno@gmail.com)
 
 **Open to software engineering & AI internships**
 
