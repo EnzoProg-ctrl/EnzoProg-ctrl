@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="./assets/marvel-header.svg" width="100%" alt="Laurenzo Centeno — Full-Stack Developer · Applied AI · Marvel fan" />
+<img src="./marvel-header.svg" width="100%" alt="Laurenzo Centeno — Full-Stack Developer · Applied AI · Marvel fan" />
 
 <br />
 
@@ -187,6 +187,6 @@ WebGL dot-field background with custom GLSL shaders, a cursor-trail Nightwing re
 
 <br /><br />
 
-<img src="./assets/marvel-footer.svg" width="100%" alt="Build. Test. Assemble. Marvel fan. Developer at heart." />
+<img src="./marvel-footer.svg" width="100%" alt="Build. Test. Assemble. Marvel fan. Developer at heart." />
 
 </div>
