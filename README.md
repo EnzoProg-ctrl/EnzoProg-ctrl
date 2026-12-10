@@ -1,4 +1,4 @@
-<!-- IRON MAN FAN INSPIRED README. -->
+<!-- IRON MAN INSPIRED README. -->
 <div align="center">
 
 <a href="https://laurenzo-centeno.vercel.app/" title="Visit Laurenzo Centeno’s portfolio"><img src="./marvel-header.svg" width="100%" alt="Laurenzo Centeno — Full-Stack Developer and Applied AI. Animated arc reactor." /></a>
