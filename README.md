@@ -9,6 +9,7 @@
 
 </div>
 
+<!-- portfolio link. -->
 <a href="https://laurenzo-centeno.vercel.app/" title="Visit my portfolio and learn more about me">
 <picture>
   <source media="(max-width: 640px)" srcset="./ironman-profile-mobile.svg" />
